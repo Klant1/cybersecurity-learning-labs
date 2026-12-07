@@ -1,0 +1,78 @@
+    1  ls
+    2  cd dow
+    3  cd Dow
+    4  cd Downloads
+    5  ls
+    6  cat auth.log
+    7  cat auth.log | grep "Failed password"
+    8  cat auth.log
+    9  cat auth.log | grep "Failed password" | 2> /dev/null
+   10  cat auth.log
+   11  cat auth.log | grep "Accepted" 
+   12  ls wtmp
+   13  cat wtmp
+   14  last wtmp
+   15  sudo last wtmp
+   16  last wtmp
+   17  sudo apt remove last
+   18  cd ...
+   19  cd ..
+   20  ls 
+   21  cd ..
+   22  ls
+   23  /cd bin
+   24  cd bin
+   25  ls last
+   26  sudo apt remove last
+   27  sudo apt remove apt list --installed | grep -i <last>
+   28  apt remove apt list --installed | grep -i <last>
+   29  apt list --installed | grep -i <keyword>
+   30  apt list --installed | grep -i last
+   31  cd ..
+   32  ls
+   33  cd home
+   34  ls
+   35  cd jeremy59
+   36  l
+   37  cd downloads
+   38  cd Downloads
+   39  last -f /Downloads/wtmp
+   40  utmpdump wtmp
+   41  utmpdump ~/Downloads/wtmp
+   42  utmpdp ~/Downloads/wtmp
+   43  wtmpdump ~/Downloads/wtmp
+   44  wtmpdp ~/Downloads/wtmp
+   45  last -f wtmp
+   46  last -f ~/Downloads/wtmp
+   47  utmpdump ~/Downloads/wtmp
+   48  sudo apt update && sudo apt install util-linux-extra
+   49  utmpdump wtmp
+   50  wtmpdb import --help
+   51  wtmpdb import -f ~/Downloads/wtmp && last -f ~/Downloads/wtmp
+   52  wtmpdb -f ~/Downloads/wtmp && last -f ~/Downloads/wtmp
+   53  wtmpdb import -f ~/Downloads/wtmp && last -f ~/Downloads/wtmp
+   54  wtmpdb import -f wtmp && last -f wtmp
+   55  ls
+   56  python3 utmp.py wtmp
+   57  cat auth.log | grep "Accepted" 
+   58  python3 utmp.py wtmp | grep "44"
+   59  python3 utmp.py wtmp | grep ":44"
+   60  python3 utmp.py wtmp | grep "06:32:44"
+   61  python3 utmp.py wtmp | grep "65.2.161.68"
+   62  cat auth.log | grep "Accepted" 
+   63  cat auth.log | tail -n 10
+   64  cat auth.log | tail -n 20
+   65  cat auth.log | tail -n 30
+   66  cat auth.log && grep --color=always -E "Accepted"
+   67  grep --color=always -E "Accepted" auth.log
+   68  cat auth.log && grep --color=always -E "Accepted|$"
+   69  grep --color=always -E "Accepted|$" auth.log
+   70  grep --color=always -E "Ended|$" auth.log
+   71  grep --color=always -E "End|$" auth.log
+   72  grep --color=always -E "Closed|$" auth.log
+   73  grep --color=always -E "closed|$" auth.log
+   74  grep --color=always -E "closed|cyberjunkie$" auth.log
+   75  grep --color=always -E "closed|cyberjunkie|65.2.161.68$" auth.log
+   76  cat auth.log && grep --color=always -E "Accepted|$"
+   77  grep --color=always -E "closed|cyberjunkie|65.2.161.68$" auth.log
+   78  grep --color=always -E "closed|cyberjunkie|root$" auth.log
