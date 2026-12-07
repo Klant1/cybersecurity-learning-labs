@@ -72,3 +72,4 @@ grep "sudo:" auth.log | grep "cyberjunkie"
 - **Disable Root & Password SSH Logins:** Set `PermitRootLogin no` and `PasswordAuthentication no` in `/etc/ssh/sshd_config` to enforce key-based authentication.
 - **Rate-Limit SSH:** Deploy **Fail2Ban** or firewall rate-limiting rules (`ufw`/`iptables`) to block automated brute-force sources.
 - **SIEM Detection Rules:** Alert on `useradd`, `usermod -aG sudo`, and anomalous `sudo` executions accessing `/etc/shadow` or invoking network utilities (`curl`/`wget`).
+This write-up was generated with the assistance of AI based on my own personal short lab notes(notes) and terminal command `history`(history).
